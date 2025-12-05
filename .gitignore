@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+*.log
+dist/
+build/
+out/
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+deployments/
+
+# Frontend
+.next/
+.vercel/
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+fhevmTemp/
+
