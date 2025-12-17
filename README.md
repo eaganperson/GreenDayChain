@@ -65,6 +65,7 @@ npm run dev
 ## Notes
 - Next.js has COOP/COEP headers configured, WASM files are in public/, Relayer SDK is loaded from CDN (cdn.zama.org) in UMD format
 - If you encounter errors like "kmsVerifierContractAddress is not of type string...", please verify that the local FHEVM node metadata and `precompiled` address files are complete
+- For production deployment, ensure all environment variables are properly configured
 
 
 
